@@ -1,0 +1,58 @@
+[
+  {
+    "id": "flatseek-2026",
+    "title": "FlatSeek: LLM-Driven Symbolic Discovery of Flat Outputs via Backward Data Generation",
+    "authors": [
+      "Zihao Fu",
+      "Xingchen Li",
+      "Keyou You"
+    ],
+    "venue": "Preprint",
+    "year": "2026",
+    "date": "2026-11",
+    "figure": "",
+    "figureAlt": "Overview of FlatSeek backward data generation and symbolic flat-output discovery",
+    "summary": "Combines backward data generation with task-specific LLM fine-tuning to discover symbolic flat outputs for general nonlinear systems, uncovers alternative flat outputs absent from the literature, and outperforms traditional symbolic and untuned LLM baselines.",
+    "highlights": [
+      "Reverses the defining reconstruction of differential flatness to synthesize certified system–flat-output training pairs.",
+      "Fine-tunes an LLM to propose symbolic flat-output candidates for unseen nonlinear dynamics.",
+      "Discovers novel alternative symbolic flat outputs on benchmark nonlinear systems."
+    ],
+    "abstract": "Differential flatness enables efficient planning and control, but discovering explicit flat outputs for general nonlinear systems remains difficult due to the lack of general methods and supervised data. We propose FlatSeek, a framework combining backward data generation with task-specific large language model (LLM) training. By reversing the defining reconstruction of flatness, we generate system-flat-output pairs with known certificates, then fine-tune an LLM to propose symbolic flat-output candidates for unseen dynamics. On literature and synthetic benchmarks, FlatSeek outperforms both the traditional symbolic methods and the untuned reference models in flat-output discovery success, and uncovers alternative symbolic flat outputs not reported in the literature.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2611.16806",
+      "pdf": "https://arxiv.org/pdf/2611.16806v1",
+      "code": "",
+      "project": ""
+    },
+    "bibtex": "@article{fu2026flatseek,\n  title={FlatSeek: LLM-Driven Symbolic Discovery of Flat Outputs via Backward Data Generation},\n  author={Fu, Zihao and Li, Xingchen and You, Keyou},\n  journal={arXiv preprint arXiv:2611.16806},\n  year={2026}\n}"
+  },
+  {
+    "id": "slym-2026",
+    "title": "SLyM: LLM-Driven Symbolic Lyapunov Function Discovery via Structure Proposal and Coefficient Optimization",
+    "authors": [
+      "Zihao Fu",
+      "Xingchen Li",
+      "Keyou You"
+    ],
+    "venue": "Preprint",
+    "year": "2026",
+    "date": "2026-11",
+    "figure": "",
+    "figureAlt": "Overview of SLyM structure proposal and convex coefficient optimization",
+    "summary": "Decomposes symbolic Lyapunov function discovery into LLM-based structure proposal and convex coefficient optimization, with local-search feedback supervision, outperforming neural, sum-of-squares (SOS), and generative baselines.",
+    "highlights": [
+      "Decouples symbolic reasoning (LLM structure proposal) from numerical precision (convex coefficient optimization).",
+      "Folds local-search structures back into supervision to broaden system coverage beyond initial proposals.",
+      "Outperforms evaluated neural, SOS, and generative baselines across stability benchmarks."
+    ],
+    "abstract": "Lyapunov functions are the cornerstone of stability analysis for dynamical systems, yet synthesizing a symbolic form remains difficult as no universal constructive algorithm exists. To address this challenge, we introduce SLyM, a framework that harnesses the knowledge and reasoning of large language models (LLMs) to discover symbolic Lyapunov functions. To avoid charging the LLM with ill-suited numerical generation, SLyM decomposes the construction into structure proposal and coefficient optimization: the LLM draws on its prior knowledge of Lyapunov constructions to propose the function structure, whose coefficients then follow from a convex program. Local-search structures are folded back into supervision, extending coverage to systems missed by the initial proposer. Across all benchmarks, SLyM consistently outperforms the evaluated neural, sum-of-squares, and generative baselines.",
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2611.15401",
+      "pdf": "https://arxiv.org/pdf/2611.15401v1",
+      "code": "",
+      "project": ""
+    },
+    "bibtex": "@article{fu2026slym,\n  title={SLyM: LLM-Driven Symbolic Lyapunov Function Discovery via Structure Proposal and Coefficient Optimization},\n  author={Fu, Zihao and Li, Xingchen and You, Keyou},\n  journal={arXiv preprint arXiv:2611.15401},\n  year={2026}\n}"
+  }
+]

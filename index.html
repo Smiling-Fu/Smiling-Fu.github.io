@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zihao Fu — Tsinghua University</title>
+  <meta name="description" content="Zihao Fu, Ph.D. Student at Department of Automation, Tsinghua University. AI for Science &amp; Engineering · Symbolic Discovery · Nonlinear Control &amp; Verification" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="site-brand" href="#about">Zihao Fu</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        Menu
+      </button>
+      <ul id="primary-nav" class="nav-links">
+        <li><a href="#about">About Me</a></li>
+        <li><a href="#research">Research Interests</a></li>
+        <li><a href="#publications">Publications</a></li>
+        <li><a href="#projects">Research Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <section id="about" class="hero-section">
+      <div class="container hero-layout">
+        <div class="hero-text">
+          <h1 class="hero-name">
+            Zihao Fu<span class="hero-native-name"> (付子豪)</span>
+          </h1>
+          <p class="hero-meta">Ph.D. Student · Department of Automation, Tsinghua University</p>
+          <p class="hero-advisor">Advisor: Prof. Keyou You</p>
+          <p class="hero-headline">AI for Science &amp; Engineering · Symbolic Discovery · Nonlinear Control &amp; Verification</p>
+          <div class="bio-paragraphs">
+            <p>I am a Ph.D. student in the Department of Automation at Tsinghua University, advised by Prof. Keyou You.</p>
+            <p>My research sits at the intersection of artificial intelligence, mathematical reasoning, and control theory. Rather than treating AI merely as a black-box surrogate, I focus on combining large language models, symbolic computation, and formal mathematical verification to discover provable, interpretable structures for complex nonlinear dynamical systems.</p>
+          </div>
+          <div class="hero-links">
+            <a class="link-pill" href="mailto:fuzh24@mails.tsinghua.edu.cn">Email</a>
+            <a class="link-pill" href="https://github.com/Smiling-Fu" target="_blank" rel="noopener noreferrer">GitHub</a>
+          </div>
+        </div>
+        
+      </div>
+    </section>
+
+    <section id="research" class="section">
+      <div class="container">
+        <h2 class="section-title">Research Interests</h2>
+        <div class="interests-grid">
+          <div class="interest-item">
+            <h3 class="interest-title">AI for Science and Engineering</h3>
+            <p class="interest-desc">Bridging foundation models with principled scientific modeling, physical invariants, and engineering design.</p>
+          </div>
+          <div class="interest-item">
+            <h3 class="interest-title">Large Language Models for Mathematical Reasoning</h3>
+            <p class="interest-desc">Structured mathematical synthesis, backward data generation, and domain-adapted reasoning for analytical derivations.</p>
+          </div>
+          <div class="interest-item">
+            <h3 class="interest-title">Symbolic Discovery</h3>
+            <p class="interest-desc">Hybrid LLM-guided structure proposal coupled with exact numerical and convex optimization for interpretable expressions.</p>
+          </div>
+          <div class="interest-item">
+            <h3 class="interest-title">Nonlinear Control and Dynamical Systems</h3>
+            <p class="interest-desc">Stability analysis, Lyapunov function construction, differential flatness, and trajectory synthesis for nonlinear systems.</p>
+          </div>
+          <div class="interest-item">
+            <h3 class="interest-title">Automated Mathematical Verification</h3>
+            <p class="interest-desc">Certifying machine-discovered candidates using formal conditions, convex certificates, and symbolic verification pipelines.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="publications" class="section">
+      <div class="container">
+        <h2 class="section-title">Publications</h2>
+        <div class="pub-list">
+          <article class="pub-item" id="flatseek-2026">
+            <div class="pub-body">
+              <div class="pub-header-meta">
+                <span class="pub-badge">Preprint</span>
+                <span class="pub-date">2026-11</span>
+              </div>
+              <h3 class="pub-title">FlatSeek: LLM-Driven Symbolic Discovery of Flat Outputs via Backward Data Generation</h3>
+              <p class="pub-authors"><span class="author-self">Zihao Fu</span>, Xingchen Li, Keyou You</p>
+              <p class="pub-summary">Combines backward data generation with task-specific LLM fine-tuning to discover symbolic flat outputs for general nonlinear systems, uncovers alternative flat outputs absent from the literature, and outperforms traditional symbolic and untuned LLM baselines.</p>
+              <ul class="pub-highlights">
+                <li>Reverses the defining reconstruction of differential flatness to synthesize certified system–flat-output training pairs.</li>
+                <li>Fine-tunes an LLM to propose symbolic flat-output candidates for unseen nonlinear dynamics.</li>
+                <li>Discovers novel alternative symbolic flat outputs on benchmark nonlinear systems.</li>
+              </ul>
+              <div class="pub-actions">
+                <a class="pub-link" href="https://arxiv.org/abs/2611.16806" target="_blank" rel="noopener noreferrer">arXiv</a>
+                <a class="pub-link" href="https://arxiv.org/pdf/2611.16806v1" target="_blank" rel="noopener noreferrer">PDF</a>
+              </div>
+              <div class="pub-details-group">
+              <details class="pub-toggle">
+                <summary>Abstract</summary>
+                <div class="pub-abstract-box">Differential flatness enables efficient planning and control, but discovering explicit flat outputs for general nonlinear systems remains difficult due to the lack of general methods and supervised data. We propose FlatSeek, a framework combining backward data generation with task-specific large language model (LLM) training. By reversing the defining reconstruction of flatness, we generate system-flat-output pairs with known certificates, then fine-tune an LLM to propose symbolic flat-output candidates for unseen dynamics. On literature and synthetic benchmarks, FlatSeek outperforms both the traditional symbolic methods and the untuned reference models in flat-output discovery success, and uncovers alternative symbolic flat outputs not reported in the literature.</div>
+              </details>
+              <details class="pub-toggle">
+                <summary>BibTeX</summary>
+                <div class="pub-bibtex-wrap">
+                  <pre id="bib-flatseek-2026" class="pub-bibtex">@article{fu2026flatseek,
+  title={FlatSeek: LLM-Driven Symbolic Discovery of Flat Outputs via Backward Data Generation},
+  author={Fu, Zihao and Li, Xingchen and You, Keyou},
+  journal={arXiv preprint arXiv:2611.16806},
+  year={2026}
+}</pre>
+                  <button class="copy-btn" type="button" data-copy-target="bib-flatseek-2026">Copy BibTeX</button>
+                </div>
+              </details>
+            </div>
+            </div>
+          </article>
+          <article class="pub-item" id="slym-2026">
+            <div class="pub-body">
+              <div class="pub-header-meta">
+                <span class="pub-badge">Preprint</span>
+                <span class="pub-date">2026-11</span>
+              </div>
+              <h3 class="pub-title">SLyM: LLM-Driven Symbolic Lyapunov Function Discovery via Structure Proposal and Coefficient Optimization</h3>
+              <p class="pub-authors"><span class="author-self">Zihao Fu</span>, Xingchen Li, Keyou You</p>
+              <p class="pub-summary">Decomposes symbolic Lyapunov function discovery into LLM-based structure proposal and convex coefficient optimization, with local-search feedback supervision, outperforming neural, sum-of-squares (SOS), and generative baselines.</p>
+              <ul class="pub-highlights">
+                <li>Decouples symbolic reasoning (LLM structure proposal) from numerical precision (convex coefficient optimization).</li>
+                <li>Folds local-search structures back into supervision to broaden system coverage beyond initial proposals.</li>
+                <li>Outperforms evaluated neural, SOS, and generative baselines across stability benchmarks.</li>
+              </ul>
+              <div class="pub-actions">
+                <a class="pub-link" href="https://arxiv.org/abs/2611.15401" target="_blank" rel="noopener noreferrer">arXiv</a>
+                <a class="pub-link" href="https://arxiv.org/pdf/2611.15401v1" target="_blank" rel="noopener noreferrer">PDF</a>
+              </div>
+              <div class="pub-details-group">
+              <details class="pub-toggle">
+                <summary>Abstract</summary>
+                <div class="pub-abstract-box">Lyapunov functions are the cornerstone of stability analysis for dynamical systems, yet synthesizing a symbolic form remains difficult as no universal constructive algorithm exists. To address this challenge, we introduce SLyM, a framework that harnesses the knowledge and reasoning of large language models (LLMs) to discover symbolic Lyapunov functions. To avoid charging the LLM with ill-suited numerical generation, SLyM decomposes the construction into structure proposal and coefficient optimization: the LLM draws on its prior knowledge of Lyapunov constructions to propose the function structure, whose coefficients then follow from a convex program. Local-search structures are folded back into supervision, extending coverage to systems missed by the initial proposer. Across all benchmarks, SLyM consistently outperforms the evaluated neural, sum-of-squares, and generative baselines.</div>
+              </details>
+              <details class="pub-toggle">
+                <summary>BibTeX</summary>
+                <div class="pub-bibtex-wrap">
+                  <pre id="bib-slym-2026" class="pub-bibtex">@article{fu2026slym,
+  title={SLyM: LLM-Driven Symbolic Lyapunov Function Discovery via Structure Proposal and Coefficient Optimization},
+  author={Fu, Zihao and Li, Xingchen and You, Keyou},
+  journal={arXiv preprint arXiv:2611.15401},
+  year={2026}
+}</pre>
+                  <button class="copy-btn" type="button" data-copy-target="bib-slym-2026">Copy BibTeX</button>
+                </div>
+              </details>
+            </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <div class="container">
+        <h2 class="section-title">Research Projects</h2>
+        <div class="projects-list">
+          <article class="project-card">
+            <div>
+              <div class="project-status">Preprint · arXiv:2611.15401</div>
+              <h3 class="project-title">SLyM — Symbolic Lyapunov Function Discovery</h3>
+              <p class="project-desc">A hybrid neuro-symbolic pipeline for synthesizing certifiable symbolic Lyapunov functions of nonlinear dynamical systems by separating functional structure proposal from convex coefficient optimization.</p>
+            </div>
+            <div>
+              <div class="project-tags">
+                <span class="project-tag">LLM Reasoning</span>
+              <span class="project-tag">Convex Optimization</span>
+              <span class="project-tag">Stability Verification</span>
+              </div>
+              <div class="project-links">
+                <a href="https://arxiv.org/abs/2611.15401" target="_blank" rel="noopener noreferrer">arXiv &rarr;</a>
+              </div>
+            </div>
+          </article>
+          <article class="project-card">
+            <div>
+              <div class="project-status">Preprint · arXiv:2611.16806</div>
+              <h3 class="project-title">FlatSeek — Symbolic Flat Output Discovery</h3>
+              <p class="project-desc">A certified data-generation and LLM fine-tuning framework that reverses flatness reconstruction to synthesize verified system–flat-output pairs and discover explicit flat outputs for nonlinear dynamics.</p>
+            </div>
+            <div>
+              <div class="project-tags">
+                <span class="project-tag">Backward Data Generation</span>
+              <span class="project-tag">Symbolic Discovery</span>
+              <span class="project-tag">Differential Flatness</span>
+              </div>
+              <div class="project-links">
+                <a href="https://arxiv.org/abs/2611.16806" target="_blank" rel="noopener noreferrer">arXiv &rarr;</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container">
+        <h2 class="section-title">Contact</h2>
+        <ul class="contact-list">
+          <li class="contact-item"><span class="contact-label">Email</span><a href="mailto:fuzh24@mails.tsinghua.edu.cn">fuzh24@mails.tsinghua.edu.cn</a><button class="inline-copy-btn" type="button" data-copy-text="fuzh24@mails.tsinghua.edu.cn">Copy</button></li>
+          <li class="contact-item"><span class="contact-label">Affiliation</span>Department of Automation, Tsinghua University</li>
+          <li class="contact-item"><span class="contact-label">Location</span>Beijing, China</li>
+          <li class="contact-item"><span class="contact-label">GitHub</span><a href="https://github.com/Smiling-Fu" target="_blank" rel="noopener noreferrer">github.com/Smiling-Fu</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; 2026 Zihao Fu.</span>
+      <span>Last updated: December 2026</span>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,34 @@
+[
+  {
+    "title": "SLyM — Symbolic Lyapunov Function Discovery",
+    "status": "Preprint · arXiv:2611.15401",
+    "tags": [
+      "LLM Reasoning",
+      "Convex Optimization",
+      "Stability Verification"
+    ],
+    "description": "A hybrid neuro-symbolic pipeline for synthesizing certifiable symbolic Lyapunov functions of nonlinear dynamical systems by separating functional structure proposal from convex coefficient optimization.",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2611.15401"
+      }
+    ]
+  },
+  {
+    "title": "FlatSeek — Symbolic Flat Output Discovery",
+    "status": "Preprint · arXiv:2611.16806",
+    "tags": [
+      "Backward Data Generation",
+      "Symbolic Discovery",
+      "Differential Flatness"
+    ],
+    "description": "A certified data-generation and LLM fine-tuning framework that reverses flatness reconstruction to synthesize verified system–flat-output pairs and discover explicit flat outputs for nonlinear dynamics.",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2611.16806"
+      }
+    ]
+  }
+]

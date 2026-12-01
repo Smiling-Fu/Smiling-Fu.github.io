@@ -1,0 +1,55 @@
+{
+  "name": "Zihao Fu",
+  "nativeName": "付子豪",
+  "role": "Ph.D. Student",
+  "department": "Department of Automation",
+  "institution": "Tsinghua University",
+  "location": "Beijing, China",
+  "advisor": {
+    "name": "Prof. Keyou You",
+    "url": ""
+  },
+  "email": "fuzh24@mails.tsinghua.edu.cn",
+  "avatar": "",
+  "cvUrl": "",
+  "headline": "AI for Science & Engineering · Symbolic Discovery · Nonlinear Control & Verification",
+  "bio": [
+    "I am a Ph.D. student in the Department of Automation at Tsinghua University, advised by Prof. Keyou You.",
+    "My research sits at the intersection of artificial intelligence, mathematical reasoning, and control theory. Rather than treating AI merely as a black-box surrogate, I focus on combining large language models, symbolic computation, and formal mathematical verification to discover provable, interpretable structures for complex nonlinear dynamical systems."
+  ],
+  "researchInterests": [
+    {
+      "title": "AI for Science and Engineering",
+      "description": "Bridging foundation models with principled scientific modeling, physical invariants, and engineering design."
+    },
+    {
+      "title": "Large Language Models for Mathematical Reasoning",
+      "description": "Structured mathematical synthesis, backward data generation, and domain-adapted reasoning for analytical derivations."
+    },
+    {
+      "title": "Symbolic Discovery",
+      "description": "Hybrid LLM-guided structure proposal coupled with exact numerical and convex optimization for interpretable expressions."
+    },
+    {
+      "title": "Nonlinear Control and Dynamical Systems",
+      "description": "Stability analysis, Lyapunov function construction, differential flatness, and trajectory synthesis for nonlinear systems."
+    },
+    {
+      "title": "Automated Mathematical Verification",
+      "description": "Certifying machine-discovered candidates using formal conditions, convex certificates, and symbolic verification pipelines."
+    }
+  ],
+  "links": [
+    {
+      "label": "Email",
+      "url": "mailto:fuzh24@mails.tsinghua.edu.cn",
+      "text": "fuzh24@mails.tsinghua.edu.cn"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/Smiling-Fu",
+      "text": "github.com/Smiling-Fu"
+    }
+  ],
+  "footerNote": "Last updated: December 2026"
+}
